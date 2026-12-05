@@ -50,8 +50,8 @@ importers:
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.16.0(jiti@2.7.0))
       '@swc/html':
-        specifier: ^1.16.22
-        version: 1.16.22
+        specifier: ^1.16.30
+        version: 1.16.30
       '@types/d3-geo':
         specifier: ^3.1.1
         version: 3.1.1
@@ -1165,86 +1165,86 @@ packages:
   '@swc/counter@0.1.3':
     resolution: {integrity: sha512-e2BR4lsJkkRlKZ/qCHPw9ZaSxc0MVUd7gtbtaB7aMvHeJVYe8sOB8DBZkP2DtISHGSku9sCK6T6cnY0CtXrOCQ==}
 
-  '@swc/html-darwin-arm64@1.16.22':
-    resolution: {integrity: sha512-nK0TVcr8Jc7MG/InPTmfBVEKKNF+mOf6p91m/vkljTnizeNyutSOwLdKUpy1j9IKafqcqQUrRs7TZpMT8OY8bA==}
+  '@swc/html-darwin-arm64@1.16.30':
+    resolution: {integrity: sha512-Mgm99/qAgMkh33NggGJ8lcs1mNJUuWqxcHLYJ+ao09Pn0BKaYHPqn7y2qzQb+7FYZXfB5WNP4Yo+tla3dNZaxw==}
     engines: {node: '>=10'}
     cpu: [arm64]
     os: [darwin]
 
-  '@swc/html-darwin-x64@1.16.22':
-    resolution: {integrity: sha512-13AcsLWiLJtwAO0YTzrY/5seIc6OnTyXieSdV7NXuwPpb2cPv+8wFpnztjHLRmVNtKTlli+SV2fib8MGECkG9w==}
+  '@swc/html-darwin-x64@1.16.30':
+    resolution: {integrity: sha512-IheyqUuy7M+MbBcJ3KqCKK0/grkI4nDvZniUjuZfYepkLeRaasIJhSNuPW3B/mppcYE9atn5cDwSgBHlkQ2Kpw==}
     engines: {node: '>=10'}
     cpu: [x64]
     os: [darwin]
 
-  '@swc/html-linux-arm-gnueabihf@1.16.22':
-    resolution: {integrity: sha512-XRTzd8LQAUlL4v5ExOp0AMWVNSNBUEYYffbhOHHcftFbK/OOWRxATzAKVSVTm0QpUrTP/EVVgzkUb1bWndaOdA==}
+  '@swc/html-linux-arm-gnueabihf@1.16.30':
+    resolution: {integrity: sha512-utyxhT6sQIyo0sACgQ+5pvW2NMZUNU6vkBgDp1ZYB1lZQ8kt1NxdGAfI7EZM/D3WpvvFS5NKyTl2tz/L6h8K0Q==}
     engines: {node: '>=10'}
     cpu: [arm]
     os: [linux]
 
-  '@swc/html-linux-arm64-gnu@1.16.22':
-    resolution: {integrity: sha512-5TNgztX9VzTKbXH6vjmXdBEwQozb2DSzwts5+zbuk3BKdtVqE7aCRnCdC3Td/yccsJS81rm8yRveicp9jmUz2A==}
+  '@swc/html-linux-arm64-gnu@1.16.30':
+    resolution: {integrity: sha512-7Kkb1v7Gq6qWz1fcpA20F8e4mUX26F1A9aPMwSt0PBm6hBtajn6B8LRt2+14P7AFoCkR54njecGTQtZdeYVrZg==}
     engines: {node: '>=10'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@swc/html-linux-arm64-musl@1.16.22':
-    resolution: {integrity: sha512-rhN2+X1ElD3DM41wEwkOdpmUBZAY1CronS87rt0Sbi3Arp2pmoP8I7eC1SjLb69MEd6wJsr2teJvcLAn78Oxdw==}
+  '@swc/html-linux-arm64-musl@1.16.30':
+    resolution: {integrity: sha512-7ShLbWaEYzHIsOyRlF2czAXsv0NNuwrQlnfY2eh4/rvMy2hME4c1z+NnnxuCj8QtT7kKcKcFXJLhw2JobAgKaQ==}
     engines: {node: '>=10'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@swc/html-linux-ppc64-gnu@1.16.22':
-    resolution: {integrity: sha512-94m1R3bs0PppwQ0V19j4UolZ/LWbARiFeKaqxBgFGBO01gHCtU9Z+8uw0PoB1L2ZlYMbupxnBeAnmytWihXlMA==}
+  '@swc/html-linux-ppc64-gnu@1.16.30':
+    resolution: {integrity: sha512-zIy/wk1ItGlctzBEFr21JARUXE3vMwIjNvN8KKrqfVxFSbYbpQ6ZJUjEkgHXwwxiG4LWGzLY7TwXcL6ps81T5Q==}
     engines: {node: '>=10'}
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
 
-  '@swc/html-linux-s390x-gnu@1.16.22':
-    resolution: {integrity: sha512-rSjXdedB4ZgF54cUGAA1nEAfKxySZdzpd4cunOcgPJN1ocXVsXJDhCwmZh+h7YXPNk8PX2I2vMzanwgtymPPbA==}
+  '@swc/html-linux-s390x-gnu@1.16.30':
+    resolution: {integrity: sha512-HXkkPoauowMEVAu8l+OPKOKylfZFfMt/1/yxvYrfcQfvi/+SrzjZLk4jpss5LrgTgrjiLowr40t8E2pi8GLSXA==}
     engines: {node: '>=10'}
     cpu: [s390x]
     os: [linux]
     libc: [glibc]
 
-  '@swc/html-linux-x64-gnu@1.16.22':
-    resolution: {integrity: sha512-yalekNvtO7rnNB/ALbg1bA5LKF18Fun/Rb+8EkXj83ASVCzxsi7Xeeopl4aobZL9LE6NJEcLIYW8GoP2YEJKfw==}
+  '@swc/html-linux-x64-gnu@1.16.30':
+    resolution: {integrity: sha512-92mcJ74r10o/cFTT28D+nA2Xcn89l35YNW7dB1Lr67O7EsMZPkXgMIP6U46eesPVGtRoDGL3a2hs6DTt4uNtBg==}
     engines: {node: '>=10'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@swc/html-linux-x64-musl@1.16.22':
-    resolution: {integrity: sha512-BjwG9jaTonrMaXOCBAPAz+asLM0dQrDesV0WIBYG0Fqgd7YlV8OuniSDz+IXGMSl+6F9HbCRqxLpHQPzMb36JA==}
+  '@swc/html-linux-x64-musl@1.16.30':
+    resolution: {integrity: sha512-0zHWUq3Uik6iI3xiyQE6IrtDiPzzZ8QmxiyT3zJJ5+YaakSqzohdTwlqd4ZCGGadDe2K+5kkR82P+m8toCpgKQ==}
     engines: {node: '>=10'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@swc/html-win32-arm64-msvc@1.16.22':
-    resolution: {integrity: sha512-tW1YsVPqgZYNoZNsXvNgXGFiouQEDGksI+FNkLCQM6Eo1ks0L52UZtLJoj5vv1GUpmTLZtDf3LCKSk21VNdh1A==}
+  '@swc/html-win32-arm64-msvc@1.16.30':
+    resolution: {integrity: sha512-2kZd8huNbb5jL3z3CeOvTJ0Zv3ZUZDW09wpLA9zij3iY8puybJGJiJHjg+oFatw4dSm2U9EvNtf0bJz84X1ZpA==}
     engines: {node: '>=10'}
     cpu: [arm64]
     os: [win32]
 
-  '@swc/html-win32-ia32-msvc@1.16.22':
-    resolution: {integrity: sha512-HbSzj9D6KmT/sIBiSu5VgQ+pVZX3s4YKwOSFnaVK+9y8IpzMjU3iaOPE4d7//FD535LT9ny8gJe7iXh9pVaFbw==}
+  '@swc/html-win32-ia32-msvc@1.16.30':
+    resolution: {integrity: sha512-kI06y5Bsz8a2y9BrytLSKlXQeHP9HXWMxy0OkgOzoss9H/wPewbziHjoLzkKBpet1ZXfU767btZ4uCkHDxCRgg==}
     engines: {node: '>=10'}
     cpu: [ia32]
     os: [win32]
 
-  '@swc/html-win32-x64-msvc@1.16.22':
-    resolution: {integrity: sha512-H1ULnwH7Vs/3AXfZtiO8spY3EhFwidm9fBsNptKSLAZGm8I2IKMkIR0SVHlan6WJYFOyMeIgyXXEmAJ8zwPs7w==}
+  '@swc/html-win32-x64-msvc@1.16.30':
+    resolution: {integrity: sha512-aRZNSPHA/SRpt6naEjs44tO2ULtY0AsjH/nnziwutjdq4wmV57hRe8BEAL04KOidBxqGsTwTBfAbma/CS6YqsQ==}
     engines: {node: '>=10'}
     cpu: [x64]
     os: [win32]
 
-  '@swc/html@1.16.22':
-    resolution: {integrity: sha512-EVxroFZO3jTezFjPXa0M3wOHA+VWsVzOUDJnfTDqrWAobbokO9FRAcwKPoi3hH5gLRPCxM160VBdJpeLiJ9heg==}
+  '@swc/html@1.16.30':
+    resolution: {integrity: sha512-5lYa/TvENSKXGJIbAV77FLOKwpDj+ZyKWIdL1GEjo4FROzYY85/s9MHqsB/J4OkLkg9+z1+aQO6m/OBj5hTQPA==}
     engines: {node: '>=14'}
 
   '@tailwindcss/node@4.3.5':
@@ -1484,35 +1484,35 @@ packages:
       oxc-transform-react:
         optional: true
 
-  '@volar/kit@2.4.31':
-    resolution: {integrity: sha512-pQgvegC28dfdNcs/iDNZVHkMs+dG7rpD9Aj+sNU2hildv1QuH7/MIoff/cSJW/IR25AGOeHWbJXWWFKDXXWtVw==}
+  '@volar/kit@2.4.32':
+    resolution: {integrity: sha512-Vb/8QZSLmEXo4yn07mfcKkMFznMjLrjhOp2miDccBccCSfCmIpdwWCET2daSGLEPVHzp0Mwlb3Y3jgRSM6eO8A==}
     peerDependencies:
       typescript: <7
 
-  '@volar/language-core@2.4.31':
-    resolution: {integrity: sha512-OM+OZfynHa1/4WlC8klqvwTQVmhYUZuwpAKdfl/rlvK8jaIozMD5qwXsOkxcRJA2tC+TEFsG1K81lNP4s/IAzQ==}
+  '@volar/language-core@2.4.32':
+    resolution: {integrity: sha512-Jsd5/I3vFwAEYCdlITJXPgWF5ZRDhRqGkgs27itCp9lE5ZBA4YaE+Q9w9gM8YUJhJUXR9jygXhhcWQ525fwuaw==}
 
-  '@volar/language-server@2.4.31':
-    resolution: {integrity: sha512-PI/3CLcoHzb3RUNuh3ecWEf3d3doGnJ7/dYTvvE+8Y9dnV2SjVXp6BP7G2S5mdq9L1yFYP5yhoEHXc1OIfmX0A==}
-    peerDependencies:
-      typescript: <7
-    peerDependenciesMeta:
-      typescript:
-        optional: true
-
-  '@volar/language-service@2.4.31':
-    resolution: {integrity: sha512-LM9HFsBVhHZ7RbFUZK9P23FvamK8XCDcN0kNgOTts02wVgnygo3ReLbmBmUZ3GuYnrYn6HHoQvqk/eHIzzTnrg==}
+  '@volar/language-server@2.4.32':
+    resolution: {integrity: sha512-pFmhlLq7H9dQo2nqsORAKUHyaUKB+AHIj+cXm+R6sppOU25NhzS7JFlJX/Tx9jWgU2cmi05kPmoBiY9x5MpVig==}
     peerDependencies:
       typescript: <7
     peerDependenciesMeta:
       typescript:
         optional: true
 
-  '@volar/source-map@2.4.31':
-    resolution: {integrity: sha512-odi31S3mKm57aO7Pd5P624FmGIB49U4lUPnYRUKvCDa8WZy5N5Yb+GMp2WJNaeIr4+q0ijNpuHsJLrfEiWvHtA==}
+  '@volar/language-service@2.4.32':
+    resolution: {integrity: sha512-8rHrkFj+/WX0jE+hecqYafnso2WXO0DADnoi3+GrNb6vN10k7le4GDnLJSG1JYm8VZTEhnFJBlao2CTCyLj6MQ==}
+    peerDependencies:
+      typescript: <7
+    peerDependenciesMeta:
+      typescript:
+        optional: true
 
-  '@volar/typescript@2.4.31':
-    resolution: {integrity: sha512-OBHLLAi03AmaRWqzytdFhgtW2B3HM+2/vXFkvnZAlEKltalUTyu+No7g9aZx7e9efrDLOtHsd/3PgCHSfgVJ/Q==}
+  '@volar/source-map@2.4.32':
+    resolution: {integrity: sha512-RtDBL6WaJZC2k2H1ivuaqlaya+7jJ3XYU7xM4gjlD6gy0CyjmSUyyjllBCrOD9KdRPxKyVE9yeL6m9dZLKPY+A==}
+
+  '@volar/typescript@2.4.32':
+    resolution: {integrity: sha512-8VpCMsGqLoI0Gr5YsrkKP0cmbq5pRQLtaGIxmMZammrMKvs/DPtvFWjhimkS7RpynhKMY1aV2fgLftA5nHBvqQ==}
     peerDependencies:
       typescript: <7
     peerDependenciesMeta:
@@ -1955,8 +1955,8 @@ packages:
   flat-cache@6.1.23:
     resolution: {integrity: sha512-f++BY9pTk+983xK1FLzlLpmM0i0z+jHmx3QESGkURMXujQZz1k5wzwX6hjnQ8goaD0B+sYnDK1yZ6MTyZfUaqA==}
 
-  flatted@3.5.1:
-    resolution: {integrity: sha512-qzp88St5qssOkS6hnWEvsFqE6SGoQtamMc6ghNo2s2idGn3rvHl/mdmLKQr5egZeVcqHfVCXtPoY+DP0flzPTg==}
+  flatted@3.6.1:
+    resolution: {integrity: sha512-y+dSAAo8rcx1/R6Z3XbZkNN2bou7nx+EhemVqSpklBZdLCxJbtCG4WnuGXrDanpFht8umbN0+4BLlf8wtDoLhg==}
 
   flattie@1.1.1:
     resolution: {integrity: sha512-9UbaD6XdAL97+k/n+N7JwX46K/M6Zc6KcFYskrYL8wbBV/Uyk0CTAMY0VT+qiK5PM7AIc9aTWYtq65U7T+aCNQ==}
@@ -2654,8 +2654,8 @@ packages:
   tailwindcss@4.3.5:
     resolution: {integrity: sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ==}
 
-  tapable@2.3.4:
-    resolution: {integrity: sha512-NHFiWnAbMJxNNpBwiO7jJVGDuqMxT9/oV8v57RR+fgBQShkJil5inGD8/xWy0hjLyHQyX1tu27QANhlz3KBqCg==}
+  tapable@2.3.6:
+    resolution: {integrity: sha512-PLvwBVHOkT+I3o03s88ZTNf9xid1+7kS5qGKxIXUsC8iEfpmvRYCzptLiajDcpbS8tVmMUlAFQk9NdgF1UUQWA==}
     engines: {node: '>=6'}
 
   tiny-inflate@1.0.3:
@@ -2739,8 +2739,8 @@ packages:
     resolution: {integrity: sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==}
     engines: {node: '>=20.18.1'}
 
-  undici@8.14.0:
-    resolution: {integrity: sha512-MqM6wqORYo0jb1WFUwFKZTFWFz6VeBMPj9op5Hq+RvlrQjISQCyLEfx5+/iqOLWC/LL1HliJ5t0NP1BgYpXeVQ==}
+  undici@8.14.1:
+    resolution: {integrity: sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==}
     engines: {node: '>=22.19.0'}
 
   unenv@2.0.0-rc.24:
@@ -3185,19 +3185,19 @@ snapshots:
     dependencies:
       '@astrojs/astro2tsx': 0.1.5
       '@astrojs/yaml2ts': 0.2.4
-      '@volar/kit': 2.4.31(typescript@6.0.3)
-      '@volar/language-core': 2.4.31
-      '@volar/language-server': 2.4.31(typescript@6.0.3)
-      '@volar/language-service': 2.4.31(typescript@6.0.3)
+      '@volar/kit': 2.4.32(typescript@6.0.3)
+      '@volar/language-core': 2.4.32
+      '@volar/language-server': 2.4.32(typescript@6.0.3)
+      '@volar/language-service': 2.4.32(typescript@6.0.3)
       muggle-string: 0.4.1
       tinyglobby: 0.2.17
-      volar-service-css: 0.0.71(@volar/language-service@2.4.31(typescript@6.0.3))
-      volar-service-emmet: 0.0.71(@volar/language-service@2.4.31(typescript@6.0.3))
-      volar-service-html: 0.0.71(@volar/language-service@2.4.31(typescript@6.0.3))
-      volar-service-prettier: 0.0.71(@volar/language-service@2.4.31(typescript@6.0.3))(prettier@3.10.2)
-      volar-service-typescript: 0.0.71(@volar/language-service@2.4.31(typescript@6.0.3))
-      volar-service-typescript-twoslash-queries: 0.0.71(@volar/language-service@2.4.31(typescript@6.0.3))
-      volar-service-yaml: 0.0.71(@volar/language-service@2.4.31(typescript@6.0.3))
+      volar-service-css: 0.0.71(@volar/language-service@2.4.32(typescript@6.0.3))
+      volar-service-emmet: 0.0.71(@volar/language-service@2.4.32(typescript@6.0.3))
+      volar-service-html: 0.0.71(@volar/language-service@2.4.32(typescript@6.0.3))
+      volar-service-prettier: 0.0.71(@volar/language-service@2.4.32(typescript@6.0.3))(prettier@3.10.2)
+      volar-service-typescript: 0.0.71(@volar/language-service@2.4.32(typescript@6.0.3))
+      volar-service-typescript-twoslash-queries: 0.0.71(@volar/language-service@2.4.32(typescript@6.0.3))
+      volar-service-yaml: 0.0.71(@volar/language-service@2.4.32(typescript@6.0.3))
       vscode-html-languageservice: 5.6.2
       vscode-uri: 3.2.0
     optionalDependencies:
@@ -3931,58 +3931,58 @@ snapshots:
 
   '@swc/counter@0.1.3': {}
 
-  '@swc/html-darwin-arm64@1.16.22':
+  '@swc/html-darwin-arm64@1.16.30':
     optional: true
 
-  '@swc/html-darwin-x64@1.16.22':
+  '@swc/html-darwin-x64@1.16.30':
     optional: true
 
-  '@swc/html-linux-arm-gnueabihf@1.16.22':
+  '@swc/html-linux-arm-gnueabihf@1.16.30':
     optional: true
 
-  '@swc/html-linux-arm64-gnu@1.16.22':
+  '@swc/html-linux-arm64-gnu@1.16.30':
     optional: true
 
-  '@swc/html-linux-arm64-musl@1.16.22':
+  '@swc/html-linux-arm64-musl@1.16.30':
     optional: true
 
-  '@swc/html-linux-ppc64-gnu@1.16.22':
+  '@swc/html-linux-ppc64-gnu@1.16.30':
     optional: true
 
-  '@swc/html-linux-s390x-gnu@1.16.22':
+  '@swc/html-linux-s390x-gnu@1.16.30':
     optional: true
 
-  '@swc/html-linux-x64-gnu@1.16.22':
+  '@swc/html-linux-x64-gnu@1.16.30':
     optional: true
 
-  '@swc/html-linux-x64-musl@1.16.22':
+  '@swc/html-linux-x64-musl@1.16.30':
     optional: true
 
-  '@swc/html-win32-arm64-msvc@1.16.22':
+  '@swc/html-win32-arm64-msvc@1.16.30':
     optional: true
 
-  '@swc/html-win32-ia32-msvc@1.16.22':
+  '@swc/html-win32-ia32-msvc@1.16.30':
     optional: true
 
-  '@swc/html-win32-x64-msvc@1.16.22':
+  '@swc/html-win32-x64-msvc@1.16.30':
     optional: true
 
-  '@swc/html@1.16.22':
+  '@swc/html@1.16.30':
     dependencies:
       '@swc/counter': 0.1.3
     optionalDependencies:
-      '@swc/html-darwin-arm64': 1.16.22
-      '@swc/html-darwin-x64': 1.16.22
-      '@swc/html-linux-arm-gnueabihf': 1.16.22
-      '@swc/html-linux-arm64-gnu': 1.16.22
-      '@swc/html-linux-arm64-musl': 1.16.22
-      '@swc/html-linux-ppc64-gnu': 1.16.22
-      '@swc/html-linux-s390x-gnu': 1.16.22
-      '@swc/html-linux-x64-gnu': 1.16.22
-      '@swc/html-linux-x64-musl': 1.16.22
-      '@swc/html-win32-arm64-msvc': 1.16.22
-      '@swc/html-win32-ia32-msvc': 1.16.22
-      '@swc/html-win32-x64-msvc': 1.16.22
+      '@swc/html-darwin-arm64': 1.16.30
+      '@swc/html-darwin-x64': 1.16.30
+      '@swc/html-linux-arm-gnueabihf': 1.16.30
+      '@swc/html-linux-arm64-gnu': 1.16.30
+      '@swc/html-linux-arm64-musl': 1.16.30
+      '@swc/html-linux-ppc64-gnu': 1.16.30
+      '@swc/html-linux-s390x-gnu': 1.16.30
+      '@swc/html-linux-x64-gnu': 1.16.30
+      '@swc/html-linux-x64-musl': 1.16.30
+      '@swc/html-win32-arm64-msvc': 1.16.30
+      '@swc/html-win32-ia32-msvc': 1.16.30
+      '@swc/html-win32-x64-msvc': 1.16.30
 
   '@tailwindcss/node@4.3.5':
     dependencies:
@@ -4224,24 +4224,24 @@ snapshots:
       '@rolldown/pluginutils': 1.1.1
       vite: 8.4.1(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
 
-  '@volar/kit@2.4.31(typescript@6.0.3)':
+  '@volar/kit@2.4.32(typescript@6.0.3)':
     dependencies:
-      '@volar/language-service': 2.4.31(typescript@6.0.3)
-      '@volar/typescript': 2.4.31(typescript@6.0.3)
+      '@volar/language-service': 2.4.32(typescript@6.0.3)
+      '@volar/typescript': 2.4.32(typescript@6.0.3)
       typesafe-path: 0.2.2
       typescript: 6.0.3
       vscode-languageserver-textdocument: 1.0.16
       vscode-uri: 3.2.0
 
-  '@volar/language-core@2.4.31':
+  '@volar/language-core@2.4.32':
     dependencies:
-      '@volar/source-map': 2.4.31
+      '@volar/source-map': 2.4.32
 
-  '@volar/language-server@2.4.31(typescript@6.0.3)':
+  '@volar/language-server@2.4.32(typescript@6.0.3)':
     dependencies:
-      '@volar/language-core': 2.4.31
-      '@volar/language-service': 2.4.31(typescript@6.0.3)
-      '@volar/typescript': 2.4.31(typescript@6.0.3)
+      '@volar/language-core': 2.4.32
+      '@volar/language-service': 2.4.32(typescript@6.0.3)
+      '@volar/typescript': 2.4.32(typescript@6.0.3)
       path-browserify: 1.0.1
       request-light: 0.7.0
       vscode-languageserver: 9.0.1
@@ -4251,21 +4251,21 @@ snapshots:
     optionalDependencies:
       typescript: 6.0.3
 
-  '@volar/language-service@2.4.31(typescript@6.0.3)':
+  '@volar/language-service@2.4.32(typescript@6.0.3)':
     dependencies:
-      '@volar/language-core': 2.4.31
+      '@volar/language-core': 2.4.32
       vscode-languageserver-protocol: 3.18.7
       vscode-languageserver-textdocument: 1.0.16
       vscode-uri: 3.2.0
     optionalDependencies:
       typescript: 6.0.3
 
-  '@volar/source-map@2.4.31': {}
+  '@volar/source-map@2.4.32': {}
 
-  '@volar/typescript@2.4.31(typescript@6.0.3)':
+  '@volar/typescript@2.4.32(typescript@6.0.3)':
     dependencies:
-      '@volar/language-core': 2.4.31
-      '@volar/language-service': 2.4.31(typescript@6.0.3)
+      '@volar/language-core': 2.4.32
+      '@volar/language-service': 2.4.32(typescript@6.0.3)
       path-browserify: 1.0.1
       vscode-uri: 3.2.0
     optionalDependencies:
@@ -4622,7 +4622,7 @@ snapshots:
   enhanced-resolve@5.27.2:
     dependencies:
       graceful-fs: 4.2.12
-      tapable: 2.3.4
+      tapable: 2.3.6
 
   entities@4.5.0: {}
 
@@ -4804,10 +4804,10 @@ snapshots:
   flat-cache@6.1.23:
     dependencies:
       cacheable: 2.5.0
-      flatted: 3.5.1
+      flatted: 3.6.1
       hookified: 1.15.1
 
-  flatted@3.5.1: {}
+  flatted@3.6.1: {}
 
   flattie@1.1.1: {}
 
@@ -5466,7 +5466,7 @@ snapshots:
 
   tailwindcss@4.3.5: {}
 
-  tapable@2.3.4: {}
+  tapable@2.3.6: {}
 
   tiny-inflate@1.0.3: {}
 
@@ -5533,7 +5533,7 @@ snapshots:
 
   undici@7.30.2: {}
 
-  undici@8.14.0: {}
+  undici@8.14.1: {}
 
   unenv@2.0.0-rc.24:
     dependencies:
@@ -5554,7 +5554,7 @@ snapshots:
       css-tree: 3.2.1
       fnv1a-64: 0.1.2
       std-env: 4.3.0
-      undici: 8.14.0
+      undici: 8.14.1
 
   unist-util-is@6.0.1:
     dependencies:
@@ -5627,45 +5627,45 @@ snapshots:
     optionalDependencies:
       vite: 8.4.1(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
 
-  volar-service-css@0.0.71(@volar/language-service@2.4.31(typescript@6.0.3)):
+  volar-service-css@0.0.71(@volar/language-service@2.4.32(typescript@6.0.3)):
     dependencies:
       vscode-css-languageservice: 6.3.10
       vscode-languageserver-textdocument: 1.0.16
       vscode-uri: 3.2.0
     optionalDependencies:
-      '@volar/language-service': 2.4.31(typescript@6.0.3)
+      '@volar/language-service': 2.4.32(typescript@6.0.3)
 
-  volar-service-emmet@0.0.71(@volar/language-service@2.4.31(typescript@6.0.3)):
+  volar-service-emmet@0.0.71(@volar/language-service@2.4.32(typescript@6.0.3)):
     dependencies:
       '@emmetio/css-parser': 0.4.1
       '@emmetio/html-matcher': 1.3.0
       '@vscode/emmet-helper': 2.11.0
       vscode-uri: 3.2.0
     optionalDependencies:
-      '@volar/language-service': 2.4.31(typescript@6.0.3)
+      '@volar/language-service': 2.4.32(typescript@6.0.3)
 
-  volar-service-html@0.0.71(@volar/language-service@2.4.31(typescript@6.0.3)):
+  volar-service-html@0.0.71(@volar/language-service@2.4.32(typescript@6.0.3)):
     dependencies:
       vscode-html-languageservice: 5.6.2
       vscode-languageserver-textdocument: 1.0.16
       vscode-uri: 3.2.0
     optionalDependencies:
-      '@volar/language-service': 2.4.31(typescript@6.0.3)
+      '@volar/language-service': 2.4.32(typescript@6.0.3)
 
-  volar-service-prettier@0.0.71(@volar/language-service@2.4.31(typescript@6.0.3))(prettier@3.10.2):
+  volar-service-prettier@0.0.71(@volar/language-service@2.4.32(typescript@6.0.3))(prettier@3.10.2):
     dependencies:
       vscode-uri: 3.2.0
     optionalDependencies:
-      '@volar/language-service': 2.4.31(typescript@6.0.3)
+      '@volar/language-service': 2.4.32(typescript@6.0.3)
       prettier: 3.10.2
 
-  volar-service-typescript-twoslash-queries@0.0.71(@volar/language-service@2.4.31(typescript@6.0.3)):
+  volar-service-typescript-twoslash-queries@0.0.71(@volar/language-service@2.4.32(typescript@6.0.3)):
     dependencies:
       vscode-uri: 3.2.0
     optionalDependencies:
-      '@volar/language-service': 2.4.31(typescript@6.0.3)
+      '@volar/language-service': 2.4.32(typescript@6.0.3)
 
-  volar-service-typescript@0.0.71(@volar/language-service@2.4.31(typescript@6.0.3)):
+  volar-service-typescript@0.0.71(@volar/language-service@2.4.32(typescript@6.0.3)):
     dependencies:
       path-browserify: 1.0.1
       semver: 7.8.6
@@ -5674,14 +5674,14 @@ snapshots:
       vscode-nls: 5.2.0
       vscode-uri: 3.2.0
     optionalDependencies:
-      '@volar/language-service': 2.4.31(typescript@6.0.3)
+      '@volar/language-service': 2.4.32(typescript@6.0.3)
 
-  volar-service-yaml@0.0.71(@volar/language-service@2.4.31(typescript@6.0.3)):
+  volar-service-yaml@0.0.71(@volar/language-service@2.4.32(typescript@6.0.3)):
     dependencies:
       vscode-uri: 3.2.0
       yaml-language-server: 1.23.0
     optionalDependencies:
-      '@volar/language-service': 2.4.31(typescript@6.0.3)
+      '@volar/language-service': 2.4.32(typescript@6.0.3)
 
   vscode-css-languageservice@6.3.10:
     dependencies:
