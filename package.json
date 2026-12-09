@@ -35,7 +35,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.14",
     "d3-geo": "^3.1.2",
-    "flag-icons": "^7.6.0",
+    "flag-icons": "^7.8.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "tailwindcss": "^4.3.5",
@@ -45,7 +45,7 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@eslint/js": "^10.0.1",
-    "@swc/html": "^1.16.22",
+    "@swc/html": "^1.16.30",
     "@types/d3-geo": "^3.1.1",
     "@types/geojson": "^7946.0.16",
     "@types/node": "^24.19.4",
@@ -58,7 +58,7 @@
     "prettier-plugin-astro": "^1.1.2",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.74.0",
-    "wrangler": "^4.171.0"
+    "typescript-eslint": "^8.75.0",
+    "wrangler": "^4.172.1"
   }
 }
