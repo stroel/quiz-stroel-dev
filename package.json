@@ -31,9 +31,9 @@
     ]
   },
   "dependencies": {
-    "@astrojs/react": "^7.1.11",
+    "@astrojs/react": "^7.1.13",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.5.3",
+    "astro": "^7.5.8",
     "d3-geo": "^3.1.2",
     "flag-icons": "^7.10.0",
     "react": "^19.3.1",
@@ -58,7 +58,7 @@
     "prettier-plugin-astro": "^1.1.2",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.77.0",
+    "typescript-eslint": "^8.79.0",
     "wrangler": "^4.177.0"
   }
 }
