@@ -37,8 +37,8 @@ Chrome, op iOS via **Deel** → **Zet op beginscherm** in Safari.
 
 | Pakket | Versie | Rol |
 |---|---|---|
-| Astro | 7.5.3 | Statische site |
-| @astrojs/react | 7.1.11 | Eilanden voor de quizzen |
+| Astro | 7.5.8 | Statische site |
+| @astrojs/react | 7.1.13 | Eilanden voor de quizzen |
 | React | 19.3.1 | UI van de quizzen |
 | Tailwind CSS | 4.3.5 | Styling |
 | flag-icons | 7.10.0 | Vlaggen als SVG |
